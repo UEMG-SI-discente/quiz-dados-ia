@@ -1,0 +1,32 @@
+{
+  "name": "quiz-dados-ia",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Quiz de Dados e Inteligência Computacional para estudo e revisão em Sistemas de Informação (AEC, Grupo 3).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validar": "node scripts/validar.mjs",
+    "validar:publicacao": "node scripts/validar.mjs --publicacao",
+    "importar": "node scripts/importar.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}
