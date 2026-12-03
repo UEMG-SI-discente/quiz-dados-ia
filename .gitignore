@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env*
+
+# Ferramentas locais de cada integrante (não fazem parte do site)
+.claude/
+.agents/
+skills-lock.json
