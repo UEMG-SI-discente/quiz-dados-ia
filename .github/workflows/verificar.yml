@@ -1,0 +1,34 @@
+# Roda a cada pull request e a cada push na developer.
+# Confere as questões e testa se o site compila. Se falhar, o PR fica bloqueado.
+name: Verificar
+
+on:
+  pull_request:
+    branches: [main, developer]
+  push:
+    branches: [developer]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Validar questões
+        # Em PR para a main, exige que não haja questões provisórias.
+        run: |
+          if [ "${{ github.base_ref }}" = "main" ]; then
+            npm run validar:publicacao
+          else
+            npm run validar
+          fi
+
+      - name: Compilar o site
+        run: npm run build
