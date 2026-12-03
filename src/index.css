@@ -1,0 +1,211 @@
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "tailwindcss";
+
+/* Identidade visual: a folha de respostas do Enade.
+   - "grade": a tinta magenta em que a folha de leitura óptica é impressa
+     (e que conversa com o rosa neon do logo de SI);
+   - "tinta": a caneta preta com que o aluno preenche as bolhas.
+   Todas as combinações de texto/fundo atendem ao contraste WCAG AA (4,5:1);
+   contornos de bolhas e campos atendem a 3:1. */
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Bricolage Grotesque Variable", "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Fira Code", Consolas, monospace;
+
+  --color-papel: #f4f6f9;
+  --color-folha: #ffffff;
+  --color-tinta: #1a1d29;
+  --color-suave: #4d5363;
+  --color-borda: #d5d9e2;
+  --color-grade: #a3245f;
+  --color-grade-media: #c0507f;
+  --color-grade-clara: #f6e3ec;
+  --color-acerto: #17703a;
+  --color-acerto-fundo: #e5f3ea;
+  --color-erro: #b3261e;
+  --color-erro-fundo: #fbeae8;
+  --color-aviso: #6e4500;
+  --color-aviso-fundo: #fff4d6;
+  --color-foco: #f2a900;
+}
+
+/* Alto contraste: preto e branco, bordas fortes. */
+html.contraste {
+  --color-papel: #ffffff;
+  --color-folha: #ffffff;
+  --color-tinta: #000000;
+  --color-suave: #000000;
+  --color-borda: #000000;
+  --color-grade: #000000;
+  --color-grade-media: #000000;
+  --color-grade-clara: #ffffff;
+  --color-acerto: #004d00;
+  --color-acerto-fundo: #ffffff;
+  --color-erro: #8b0000;
+  --color-erro-fundo: #ffffff;
+  --color-aviso: #000000;
+  --color-aviso-fundo: #ffffff;
+  --color-foco: #ff6a00;
+}
+html.contraste .etiqueta-origem { border: 2px solid #000; }
+
+/* Estilos base ficam na camada "base" para que as classes utilitárias
+   (botões, menu) possam sobrescrevê-los. */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-papel text-tinta font-sans antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, legend {
+    @apply font-display text-tinta;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  a {
+    @apply text-tinta underline decoration-grade decoration-2 underline-offset-3;
+  }
+  a:hover {
+    @apply decoration-[3px];
+  }
+
+  code {
+    @apply font-mono text-[0.9em] bg-grade-clara text-tinta rounded-sm px-1 py-0.5;
+  }
+
+  ::selection {
+    background: var(--color-grade-clara);
+  }
+}
+
+/* Foco sempre visível para quem navega pelo teclado. */
+:focus-visible {
+  outline: 3px solid var(--color-foco);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@layer components {
+  /* Bolha da folha de respostas. O preenchimento acompanha o rádio/checkbox
+     escondido dentro do mesmo <label>, para continuar acessível ao teclado. */
+  .bolha {
+    display: inline-grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9999px;
+    border: 2px solid var(--color-grade-media);
+    color: var(--color-grade);
+    background: var(--color-folha);
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1;
+    transition: background-color 120ms ease-out, color 120ms ease-out, border-color 120ms ease-out, transform 120ms ease-out;
+  }
+  .bolha-pequena {
+    width: 1.5rem;
+    height: 1.5rem;
+    font-size: 0.8rem;
+  }
+  .marcada .bolha,
+  .bolha.marcada,
+  label:has(input:checked) .bolha {
+    background: var(--color-tinta);
+    border-color: var(--color-tinta);
+    color: #fff;
+  }
+  label:has(input:checked) .bolha {
+    animation: preencher 160ms ease-out;
+  }
+  label:has(input:focus-visible) {
+    outline: 3px solid var(--color-foco);
+    outline-offset: 2px;
+  }
+}
+
+/* Blocos das questões reais: código (SQL, Prolog, modelos) e tabelas de dados. */
+@layer components {
+  .bloco-codigo {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    background: var(--color-papel);
+    border: 1px solid var(--color-borda);
+    border-left: 4px solid var(--color-grade-media);
+    border-radius: 4px;
+    padding: 0.75rem 1rem;
+    overflow-x: auto;
+    white-space: pre;
+  }
+  .bloco-codigo code {
+    background: none;
+    padding: 0;
+    font-size: inherit;
+  }
+  .tabela-questao {
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    min-width: 16rem;
+  }
+  .tabela-questao caption {
+    text-align: left;
+    font-family: var(--font-display);
+    font-weight: 700;
+    padding-bottom: 0.25rem;
+  }
+  .tabela-questao th,
+  .tabela-questao td {
+    border: 1px solid var(--color-borda);
+    padding: 0.3rem 0.75rem;
+    text-align: left;
+  }
+  .tabela-questao th {
+    background: var(--color-grade-clara);
+    font-weight: 700;
+  }
+}
+
+@keyframes preencher {
+  from { transform: scale(0.8); }
+  to { transform: scale(1); }
+}
+
+/* Regiões que recebem foco por programação (conteúdo principal, retorno da
+   resposta) não precisam de contorno: o leitor de tela já anuncia o destino. */
+[tabindex="-1"]:focus,
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+
+/* Campo escondido visualmente mas presente para teclado e leitor de tela. */
+.apenas-leitor,
+.campo-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
