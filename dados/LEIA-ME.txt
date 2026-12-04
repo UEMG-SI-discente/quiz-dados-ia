@@ -1,1 +1,6 @@
-Coloque aqui o CSV exportado da planilha (questoes.csv).
+questoes.csv é a planilha com todas as questões do quiz.
+
+- Para cadastrar questões novas: importe este arquivo no Google Sheets, acrescente linhas novas,
+  baixe de novo em CSV, salve aqui por cima e rode "npm run importar" e "npm run validar".
+- O importar SUBSTITUI todas as questões do site pelas da planilha: não apague linhas que devem continuar no quiz.
+- Para gerar esta planilha de novo a partir do site: "npm run exportar".

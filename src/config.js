@@ -8,7 +8,7 @@ export const SITE = {
   disciplina: 'Tópicos em Sistemas de Informação',
   professora: 'Prof.ª Clarete Aparecida Diniz Gomes',
   grupo: 'Grupo 3',
-  integrantes: ['Enzo José Oliveira Pereira', 'Lívya Silva de Carvalho', 'Nathan Massamb Belinato', 'Darleson Vieira Silva Jerônimo', 'Kayan Paiva'],
+  integrantes: ['Enzo José Oliveira Pereira', 'Lívya Silva de Carvalho', 'Nathan Massamb Belinato', 'Darleson Vieira Silva Jerônimo'],
   ano: 2026,
 
   // Arquivo do logo do curso, dentro da pasta public/.

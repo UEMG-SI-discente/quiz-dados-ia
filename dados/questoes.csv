@@ -1,0 +1,310 @@
+﻿id,origem,prova,instituicao,ano,numero,assunto,dificuldade,enunciado,alt_a,alt_b,alt_c,alt_d,alt_e,gabarito,explicacao,referencia,imagem,imagem_descricao,provisoria
+"enade-2021-10","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","10","mineracao-decisao","media","Na atual conjuntura, as organizações são pressionadas a assumirem posicionamentos cada vez mais resilientes, responsivos e inovadores. Para tanto, elas devem se empenhar na assimilação dos estímulos do ambiente (mercados físicos ou virtuais), na avaliação de suas potencialidades e limitações, bem como na proposição de valor que atenda as expectativas e seus clientes.
+
+O gráfico a seguir apresenta os principais benefícios para as empresas em relação ao uso de redes sociais.
+
+Tabela Principais benefícios do uso de redes sociais (dados do gráfico da prova)
+| Benefício | Percentual |
+| Divulgação da sua marca | 53,0% |
+| Engajamento com a sua audiência | 44,2% |
+| Aumento de vendas e do número de clientes | 38,1% |
+| Aumento de tráfego no blog/site | 35,0% |
+| Outro | 0,3% |
+
+Fonte: Terceira edição da Social Media Trends (2019), adaptado.
+
+Considerando as informações apresentadas, avalie as afirmações a seguir.
+
+I. As redes sociais apresentam-se como oportunidades para a área de inteligência organizacional e competitiva, demandando uma nova arquitetura de informação nas organizações.
+II. A interação dinâmica dos usuários pelas redes sociais fornece subsídios não apenas de consumidores, mas também de colaboradores e pode ser utilizada para análise e tomada de decisão.
+III. A adoção de redes sociais pelas empresas demonstra a sua capacidade técnica para adotar esses dados no planejamento estratégico e na arquitetura da informação.
+IV. A inteligência organizacional e competitiva está baseada na capacidade de as organizações monitorarem e analisarem as informações para que se adaptem e se desenvolvam de forma sustentável.
+
+É correto apenas o que se afirma em","I e IV.","II e III.","III e IV.","I, II e III.","I, II e IV.","E","I, II e IV estão corretas. As redes sociais geram um grande volume de dados sobre clientes e colaboradores, que a inteligência competitiva pode monitorar e analisar para apoiar decisões (I e II). A inteligência organizacional e competitiva é justamente a capacidade de monitorar e analisar informações para a organização se adaptar (IV).
+
+A III está errada porque estar presente nas redes sociais não prova que a empresa tem capacidade técnica para usar esses dados no planejamento estratégico. Ter o perfil é uma coisa; coletar, organizar e analisar os dados exige estrutura, ferramentas e pessoas preparadas.","","","",""
+"enade-2021-12","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","12","banco-de-dados","media","A segurança dos dados refere-se às medidas que garantem confidencialidade, integridade e disponibilidade dos sistemas de informação e dos dados neles armazenados. É importante compreender que a segurança dos dados exige uma abordagem ampla em toda a empresa. Com base no exposto, não é possível proteger os dados se eles não forem resguardados por todos os processos que os circundam. A segurança dos dados depende de fatores como arquitetura dos sistemas, sistemas de hardware e software, rede e seus dispositivos, como também de pessoas internas e externas à organização.
+
+ROB, P.; CORONEL, C. Sistemas de banco de dados: projeto, implementação e gerenciamento. São Paulo: Cengage Learning, 2011, p. 652 (adaptado).
+
+Considerando a segurança em bancos de dados, avalie as asserções a seguir e a relação proposta entre elas.
+
+I. A confidencialidade dos dados é o que garante que eles estejam protegidos contra acesso não autorizado e em caso de acesso autorizado, que sejam utilizados apenas para a finalidade designada.
+
+PORQUE
+
+II. As permissões de acesso às informações contidas nos bancos de dados dependem também da disponibilidade de acesso aos dados, sempre que solicitado por usuários autorizados para finalidades autorizadas.
+
+A respeito dessas asserções, assinale a opção correta.","As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.","As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.","A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.","A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.","As asserções I e II são proposições falsas.","B","As duas asserções são verdadeiras, mas tratam de propriedades diferentes. A I define corretamente a confidencialidade: impedir o acesso não autorizado e garantir que o acesso autorizado seja usado só para a finalidade prevista. A II fala da disponibilidade: os dados precisam estar acessíveis sempre que um usuário autorizado pedir.
+
+A II não justifica a I: a confidencialidade não existe ""porque"" os dados estão disponíveis. Confidencialidade, integridade e disponibilidade são três pilares independentes da segurança, e um não explica o outro.","","","",""
+"enade-2021-20","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","20","inteligencia-artificial","media","O paradigma de programação em lógica constitui-se como um processo de definição de relações em que se constroem fatos e regras sobre os elementos e suas relações. A ativação dos programas acontece por meio de consultas (ou perguntas) sobre o relacionamento definido. Ao construir-se um banco de dados referente a uma família, inicia-se pelas relações de parentesco, tais como:
+
+`pai(joão,maria)` convencionado que joão é pai de maria
+`mãe(maria,luiz)` convencionado que maria é mãe de luiz
+
+As cláusulas, sem condições, definem os fatos sobre o domínio do problema. De outra maneira, é possível definir as regras que são cláusulas com condições:
+
+```
+avô_materno(joão,luiz):-pai(joão,maria), mãe(maria,luiz)
+```
+
+Nesse contexto, avalie as afirmações a seguir.
+
+I. A consulta `mãe(maria, X)` retorna verdadeiro conforme identificado na cláusula.
+II. A conclusão joão é avô materno de luiz é identificada como cabeça da cláusula.
+III. A regra `irmão(X,Y):-pai(Z, X), pai(Z, Y)` é uma regra genérica que define irmãos por parte de pai.
+IV. A regra `avo_materno(X,Y):-pai(Z,X), mae(Y,Z)` é uma regra genérica para o programa.
+
+É correto apenas o que se afirma em","I e II.","II e III.","III e IV.","I, II e IV.","I, III e IV.","B","II e III estão corretas. Em uma regra `cabeça :- corpo`, a cabeça é a conclusão, que vale quando o corpo é verdadeiro; por isso ""joão é avô materno de luiz"" é a cabeça da cláusula (II). A regra da III diz que X e Y são irmãos quando têm o mesmo pai Z, o que é uma regra genérica, com variáveis (III).
+
+A I está errada porque uma consulta com variável não responde só ""verdadeiro"": ela devolve o valor que satisfaz a consulta, no caso `X = luiz`. A IV está errada porque os argumentos estão trocados: `pai(Z,X)` diz que Z é pai de X, e `mae(Y,Z)` diz que Y é mãe de Z. A regra certa seria `avo_materno(X,Y) :- pai(X,Z), mae(Z,Y)`: X é pai de Z, e Z é mãe de Y.","","","",""
+"enade-2021-21","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","21","sql","media","Dado o controle de estoques de uma empresa de produção e embarque de peças, observe a descrição do esquema relacional abaixo para as tabelas Peça, Fornecedor e Embarque.
+
+```
+Peça(CodPeça, NomePeça, CorPeça, PesoPeça)
+Fornecedor(CodFornecedor, NomeFornecedor, StatusFornecedor)
+Embarque(CodPeça, CodFornecedor, QuantidadeEmbarque)
+```
+
+Em Embarque, CodPeça referencia Peça e CodFornecedor referencia Fornecedor.
+
+Na prova, as chaves primárias aparecem sublinhadas: `CodPeça` em Peça, `CodFornecedor` em Fornecedor e o par `(CodPeça, CodFornecedor)` em Embarque. Considere, ainda, que é necessário executar um comando SQL (Structured Query Language) que recupere todas as tuplas na base de dados (`CodPeça`, `NomePeça`) que possuem a quantidade de peças embarcadas maior do que 100.
+
+Com base nessas informações, avalie os comandos a seguir.
+
+I.
+```
+SELECT Embarque.CodPeça, Peça.NomePeça
+FROM Peça WHERE CodPeça IN
+     (SELECT Embarque.CodPeça
+      FROM Embarque
+      WHERE Embarque.QuantidadeEmbarque > 100);
+```
+
+II.
+```
+SELECT Peça.CodPeça, Peça.NomePeça
+FROM Peça Embarque
+WHERE Peça.CodPeça = Embarque.CodPeça AND
+      Embarque.QuantidadeEmbarque > 100;
+```
+
+III.
+```
+SELECT P.CodPeça, P.NomePeça
+FROM Peça P JOIN Embarque E ON P.CodPeça = E.CodPeça AND
+     E.QuantidadeEmbarque > 100;
+```
+
+IV.
+```
+SELECT CodPeça, NomePeça
+FROM Peça JOIN Embarque ON Peça.CodPeça = Embarque.CodPeça AND
+     Embarque.QuantidadeEmbarque > 100;
+```
+
+São comandos SQL que promovem a recuperação da informação apenas os descritos em","I e II.","I e IV.","II e III.","I, III e IV.","II, III e IV.","C","II e III recuperam a informação. A III faz a junção explícita com `JOIN ... ON` e filtra a quantidade. A II faz a mesma junção de forma implícita, com a condição no `WHERE`. Na prova falta a vírgula entre `Peça` e `Embarque`, mas o gabarito oficial considera o comando como `FROM Peça, Embarque`.
+
+O I falha porque a consulta externa seleciona `Embarque.CodPeça`, mas a tabela Embarque só aparece dentro da subconsulta; no `FROM` externo só existe Peça. O IV falha porque `CodPeça` existe nas duas tabelas e aparece no `SELECT` sem dizer de qual tabela é. O SGBD acusa coluna ambígua.","","","",""
+"enade-2021-23","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","23","sql","facil","É possível recuperar conjuntos de dados de forma organizada e que façam sentido para gerar informações. Nesse contexto, a recuperação de informações gravadas nos bancos de dados ocorre por meio de consultas SQL - Structured Query Language (linguagem de consulta de dados estruturados).
+
+Considere o seguinte conjunto de tabelas de banco de dados:
+
+Tabela MOTORISTA
+| IDMOTO | NOME | TELEFONE | IDADE |
+| 22 | José | 8888-0000 | 45 |
+| 29 | Maria | 9999-0000 | 33 |
+| 31 | Antônio | Null | 35 |
+| 32 | Carlos | 3333-9999 | 16 |
+| 58 | Josefina | 3333-0000 | 60 |
+| 64 | Marilda | 3333-1111 | 26 |
+
+Tabela CARRO
+| IDCARRO | NOMECARRO | COR |
+| 101 | Ônix | Vermelho |
+| 102 | Gol | Vermelho |
+| 103 | Civic | Verde |
+| 104 | Pálio | Azul |
+
+Tabela RESERVAS
+| IDMOTO | IDCARRO | DIA |
+| 22 | 101 | 07/08/2020 |
+| 22 | 102 | 07/08/2020 |
+| 22 | 103 | 09/08/2020 |
+| 22 | 104 | 10/08/2020 |
+| 31 | 102 | 10/08/2020 |
+| 31 | 103 | 11/08/2020 |
+| 64 | 101 | 13/08/2020 |
+
+Com base nas informações apresentadas, qual das seguintes consultas traria o nome dos motoristas que reservaram os carros vermelhos?","```
+SELECT M.NOME
+FROM MOTORISTA M
+WHERE M.IDMOTO IN
+      (SELECT R.IDMOTO
+       FROM RESERVAS R
+       WHERE R.IDCARRO NOT IN
+        (SELECT C.IDCARRO
+         FROM CARRO C
+         WHERE C.COR = 'Vermelho'))
+```","```
+SELECT M.NOME
+FROM MOTORISTA M
+WHERE M.IDMOTO IN
+      (SELECT R.IDMOTO
+       FROM RESERVAS R
+       WHERE R.IDCARRO IN
+        (SELECT C.IDCARRO
+         FROM CARRO C
+         WHERE C.COR = 'Vermelho'))
+```","```
+SELECT M.NOME
+FROM MOTORISTA M
+WHERE M.IDMOTO IN
+      (SELECT R.IDMOTO
+       FROM RESERVAS R
+       WHERE R.IDCARRO NOT IN
+        (SELECT C.IDCARRO
+         FROM CARRO C
+         WHERE C.COR = 'Vermelho'))
+```","```
+SELECT M.NOME
+FROM MOTORISTA M
+WHERE M.IDMOTO NOT IN
+      (SELECT R.IDMOTO
+       FROM RESERVAS R
+       WHERE R.IDCARRO NOT IN
+        (SELECT C.IDCARRO
+         FROM CARRO C
+         WHERE C.COR = 'Vermelho'))
+```","```
+SELECT M.NOME
+FROM MARINHEIROS M
+WHERE M.IDMARI NOT IN
+      (SELECT R.IDMARI
+       FROM RESERVAS R
+       WHERE R.IDBARCO ANY
+        (SELECT B.IDBARCO
+         FROM BARCO B
+         WHERE B.COR = 'Vermelho'))
+```","B","Leia a consulta B de dentro para fora. A subconsulta mais interna devolve os carros vermelhos (101 e 102). A do meio devolve quem reservou esses carros (motoristas 22, 31 e 64). A externa mostra os nomes: José, Antônio e Marilda.
+
+A e C são iguais na prova e usam `NOT IN` no meio, então trazem quem reservou algum carro que não é vermelho (José e Antônio), o que é outra pergunta. A D traz quem nunca reservou carro de outra cor, o que inclui quem nem fez reserva (Maria, Carlos, Josefina e Marilda). A E usa tabelas que não existem neste banco (MARINHEIROS, BARCO) e ainda tem `ANY` sem operador de comparação, o que é erro de sintaxe.","","","",""
+"enade-2021-24","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","24","mineracao-decisao","media","A pesquisa operacional é tanto ciência quanto arte. Ciência por causa das técnicas matemáticas envolvidas (objetivo) e arte porque o sucesso das fases que precedem e sucedem a solução do modelo matemático depende muito da criatividade e experiência dos profissionais de pesquisa operacional (subjetivo).
+
+ARENALES, M. et al. Pesquisa Operacional. Rio de Janeiro: Elsevier, 2011, p. 5 (adaptado).
+
+Suponha que uma empresa de montagem de computadores fabrica três tipos básicos de dispositivos: desktops, notebooks e netbooks. A produção da empresa ocorre em suas duas fábricas, uma na zona franca de Manaus e outra na região Sul do país. De acordo com a última venda realizada, a empresa precisa entregar 16 mil desktops, 6 mil notebooks e 28 mil netbooks. A fábrica de Manaus tem custo de produção diário de R$ 150.000,00 para produção de 8 mil desktops, mil notebooks e 2 mil netbooks. O custo de produção diário da fábrica da região Sul é de R$ 210.000,00 para a produção de 2 mil desktops, mil notebooks e 7 mil netbooks.
+
+Considerando as informações apresentadas, escolha o modelo que representa a situação descrita e determina a quantidade de dias que cada uma das fábricas deverá operar para atender à demanda do pedido ao menor custo.","```
+Min Z = 150.000x + 210.000y
+Sujeito a:
+R1 = 8x + 2y <= 16
+R2 = x + y <= 6
+R3 = 2x + 7y <= 28
+```","```
+Min Z = 150.000x + 210.000y
+Sujeito a:
+R1 = 8x + 2y >= 16
+R2 = x + y >= 6
+R3 = 2x + 7y >= 28
+```","```
+Min Z = 150.000x + 210.000y
+Sujeito a:
+R1 = 8x + 2y = 16
+R2 = x + y = 6
+R3 = 2x + 7y >= 28
+```","```
+Min Z = 150.000x + 210.000y
+Sujeito a:
+R1 = 8x - 2y <= 16
+R2 = x - y <= 6
+R3 = 2x - 7y <= 28
+```","```
+Min Z = 150.000x + 210.000y
+Sujeito a:
+R1 = 8x - 2y <= 16
+R2 = x + y <= 6
+R3 = 2x - 7y <= 28
+```","B","Sendo x os dias de operação em Manaus e y os dias no Sul, o objetivo é minimizar o custo `150.000x + 210.000y`. Cada restrição diz que a produção somada das duas fábricas precisa atingir pelo menos o pedido, em milhares: desktops `8x + 2y >= 16`, notebooks `x + y >= 6` e netbooks `2x + 7y >= 28`. Por isso as restrições são de ""maior ou igual"", como na B.
+
+Com ""menor ou igual"" (A), a solução de menor custo seria não produzir nada (x = y = 0), o que não atende o pedido. A C obriga a produzir exatamente a demanda de desktops e notebooks, o que é rígido demais e não representa o problema. D e E trocam soma por subtração, mas a produção das duas fábricas se soma.","","","",""
+"enade-2021-26","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","26","mineracao-decisao","facil","A expressão Big Data refere-se a um conjunto de técnicas e ferramentas para o armazenamento e manipulação de conjuntos de dados muito grandes. Tecnologias tradicionais, como bancos de dados relacionais e ferramentas de processamento sequencial, não suportam o vasto volume de dados. O Big Data possui quatro características marcantes: volume, variedade, velocidade e veracidade.
+
+Disponível em: https://sol.sbc.org.br/livros/index.php/sbc/catalog/. Acesso em: 13 jun. 2020 (adaptado).
+
+Considerando as informações apresentadas e o conjunto de características marcantes do Big Data, avalie as afirmações a seguir.
+
+I. Em relação ao volume, a quantidade de dados gerados e coletados em diversos tipos de aplicações está aumentando exponencialmente, e as ferramentas de Big Data devem ser capazes de lidar apropriadamente com esse desafio.
+II. No que diz respeito à variedade, os dados podem ser coletados de diferentes fontes e com diferentes formatos e estruturas e se dividem em dados estruturados, como os dados dos cidadãos; dados semiestruturados, como os dados de sensores; e dados não-estruturados, como os de câmeras de vídeo de segurança.
+III. Quanto à velocidade, o processamento de dados deve ocorrer em condições de alta latência, pois eles podem se tornar inúteis, como, por exemplo, dados coletados de sensores de veículos, a análise de redes sociais e as informações sobre o trânsito da cidade.
+IV. No que se refere à veracidade, como os dados são coletados de múltiplas fontes, é importante garantir sua qualidade, utilizando fontes confiáveis e consistentes, a fim de evitar erros e comprometer as análises.
+
+É correto apenas o que se afirma em","I e IV.","II e III.","III e IV.","I, II e III.","I, II e IV.","E","I, II e IV descrevem corretamente volume, variedade e veracidade.
+
+A III troca o sentido da velocidade: como os dados de sensores, redes sociais e trânsito perdem valor rapidamente, eles precisam ser processados com baixa latência, ou seja, com pouco atraso. Alta latência significa demora, que é justamente o que torna esses dados inúteis.","","","",""
+"enade-2021-29","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","29","banco-de-dados","dificil","Suponha que, como projetista de dados, você precisa desenvolver um sistema para uma clínica médica. Após consultar todos os envolvidos, foi proposto o seguinte modelo de entidades e relacionamentos.
+
+[figura]
+
+ALVES, W. P. Banco de dados. São Paulo: Érica, 2014.
+
+Considerando esse contexto e o modelo de entidades e relacionamentos proposto, avalie as afirmações a seguir.
+
+I. A restrição de participação da entidade MÉDICO é total, pois um médico precisa atuar em pelo menos uma área da medicina; com relação à ESPECIALIDADE, a restrição é parcial, pois pode haver especialidade sem nenhum médico associado.
+II. A restrição de participação de PACIENTE é parcial, pois não é obrigatório o PACIENTE ter dependentes; já para DEPENDENTE a restrição é total, uma vez que é preciso ter um responsável (PACIENTE) cadastrado no banco de dados.
+III. A restrição de participação de PACIENTE é parcial, já que se pode ter o cadastro do paciente no banco de dados sem ter consulta marcada; já para CONSULTA a restrição é total, uma vez que uma consulta somente pode ser agendada para um paciente cadastrado.
+IV. A razão da cardinalidade é 1:N, pois um paciente pode marcar várias consultas, em dias e horários diferentes, e a consulta (em data e horário específicos) pode ser agendada para vários pacientes.
+
+É correto apenas o que se afirma em","I e III.","II e IV.","III e IV.","I, II e III.","I, II e IV.","D","Participação total significa que toda instância da entidade precisa participar do relacionamento (mínimo 1); parcial significa que ela pode existir sem participar (mínimo 0).
+
+I: todo médico atua em pelo menos uma especialidade (total), e uma especialidade pode estar cadastrada sem médicos (parcial). II: no relacionamento ""Depende de"", PACIENTE tem (0,N), então pode não ter dependentes (parcial). DEPENDENTE é entidade fraca, com (1,1), e só existe ligado a um paciente (total). III: em ""Marca"", PACIENTE tem (0,N), então pode estar cadastrado sem consulta (parcial), e CONSULTA tem (1,1), então sempre pertence a um paciente (total).
+
+A IV está errada: a razão 1:N significa que um paciente marca várias consultas, mas cada consulta pertence a um único paciente. Dizer que a mesma consulta pode ser agendada para vários pacientes descreve N:N e contradiz o (1,1) do lado de CONSULTA.","","questoes/enade-2021-29-der.png","Diagrama entidade-relacionamento de uma clínica médica. ESPECIALIDADE (CodigoEspecialidade, Descrição) liga-se a MEDICO pelo relacionamento Atua na, com (1,N) do lado de ESPECIALIDADE e (1,1) do lado de MEDICO. MEDICO (CodigoMedico, NomeMedico, CRM, Endereço, Telefone) liga-se a CONSULTA por Atende: (1,1) do lado de MEDICO e (1,N) do lado de CONSULTA. CONSULTA (DataConsulta, HoraConsulta, InformaçoesMedidas) liga-se a FUNCIONARIO por Agenda: (1,N) do lado de CONSULTA e (0,1) do lado de FUNCIONARIO. CONSULTA liga-se a PACIENTE por Marca: (1,1) do lado de CONSULTA e (0,N) do lado de PACIENTE. CONVENIO (CodigoConvenio, NomeConvenio) liga-se a PACIENTE por Possui: (1,1) do lado de CONVENIO e (0,N) do lado de PACIENTE. PACIENTE (CodigoPaciente, NomePaciente, EstadoCivil, LocalTrabalho, CodigoConveniado, DataNascimento, Endereco, CPF, RG, Sexo, Telefone) liga-se à entidade fraca DEPENDENTE (NomeDependente, DataNascimento, Sexo, TipoRelacao) pelo relacionamento identificador Depende de: (0,N) do lado de PACIENTE e (1,1) do lado de DEPENDENTE.",""
+"enade-2021-30","enade","Enade Sistemas de Informação (Bacharelado)","Inep","2021","30","inteligencia-artificial","facil","Um Sistema de Informação Gerencial (SIG) representa um conjunto de recursos dentre os quais é possível citar os sistemas: de apoio à decisão, de especialistas, de informação executiva, de gestão de pessoas e de gestão de projetos, os quais permitem que a instituição funcione de forma eficiente. Os sistemas especialistas são sistemas inteligentes que armazenam e processam o conhecimento adquirido de profissionais especializados em uma determinada área do conhecimento.
+
+SPIRLANDELLI, L. P. et al. Sistemas especialistas: um estudo de caso com o EXPERT SINTA. Revista Eletrônica de Sistema de Informação e Gestão Tecnológica. Franca, v. 1, n. 1, p. 1-16, 2011 (adaptado).
+
+Considerando o uso de um componente para um sistema especialista voltado para diagnósticos médicos, assinale a opção correta.","Base de conhecimento é o componente que mantém os axiomas gramaticais e léxicos definidos pelos especialistas.","Base de informações estratégicas é o componente que possui as técnicas de navegação nas bases de conhecimento.","Base de regras é o componente que traduz todas as informações externas que estejam em interação com o sistema especialista.","Analisador semântico é o componente que obtém e armazena informações sobre diagnósticos por meio de um reconhecimento de regras gramaticais.","Motor de inferência é o componente que possui um conjunto de heurísticas adotadas para a resolução de problemas na execução das tarefas.","E","O motor de inferência é o ""raciocínio"" do sistema especialista: ele aplica as regras e heurísticas da base de conhecimento aos dados do caso (os sintomas, por exemplo) para chegar a uma conclusão (o diagnóstico).
+
+A base de conhecimento guarda fatos e regras do domínio (médico, neste caso), não regras gramaticais (A). ""Base de informações estratégicas"" não é um componente clássico de sistema especialista (B). A base de regras armazena regras; quem faz a comunicação com o mundo externo é a interface com o usuário (C). Analisador semântico é um componente de processamento de linguagem natural, não o responsável pelos diagnósticos (D).","","","",""
+"poscomp-2025-19","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","19","mineracao-decisao","facil","Sobre a correlação, assinale a alternativa correta.","A correlação linear procura medir o grau da relação entre duas variáveis determinísticas X e Y através da disposição dos pontos (X,Y) em torno de uma hipérbole.","A correlação é considerada negativa se os valores crescentes de X estiverem associados aos valores crescentes de Y, ou os valores decrescentes de X estiverem associados a valores decrescentes da variável Y.","A correlação é considerada positiva quando os valores crescentes da variável X estiverem associados a valores decrescentes da variável Y, ou os valores decrescentes de X estiverem associados a valores crescentes da variável Y.","Na correlação linear perfeita positiva, os pontos (X,Y) estão perfeitamente alinhados. Quando os pontos estiverem perfeitamente alinhados, mas em sentido contrário, a correlação é denominada perfeita negativa.","Quando duas variáveis X e Y forem independentes, o coeficiente de correlação é espúrio. Entretanto, algumas vezes, isso não ocorre, podendo assim mesmo o coeficiente apresentar um valor próximo de +/- 1. Nesse caso, a correlação é nula.","D","Na correlação linear perfeita, todos os pontos ficam sobre uma reta: subindo, é perfeita positiva (coeficiente +1); descendo, é perfeita negativa (coeficiente -1).
+
+A está errada porque a correlação linear mede a relação em torno de uma reta, não de uma hipérbole, e trata de variáveis aleatórias, não determinísticas. B e C trocam as definições: X e Y crescendo juntos é correlação positiva, e um crescendo enquanto o outro diminui é negativa. A E mistura os conceitos: variáveis independentes têm correlação nula (perto de 0), e um coeficiente perto de ±1 entre variáveis sem relação real é uma correlação espúria, não nula.","","","",""
+"poscomp-2025-51","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","51","sql","dificil","Considere o esquema de relação `BEM (id, nome, valor)`, pertinente aos bens de uma pessoa em um banco de dados. BEM é o nome da relação; o atributo id é a chave primária; os atributos nome e valor referem-se à descrição do bem e ao valor monetário avaliado do bem, respectivamente. Seja V o conjunto de valores distintos dos bens avaliados na relação BEM, onde a cardinalidade de V é superior a 10, analise a expressão SQL abaixo:
+
+```
+SELECT id, nome, valor
+FROM BEM AS B1
+WHERE 1 >= ( SELECT COUNT(DISTINCT B2.valor)
+             FROM BEM AS B2
+             WHERE B2.valor < B1.valor )
+```
+
+A execução dessa expressão resulta no(s) bem(ns) cujo valor da avaliação é igual ao","maior valor em V.","maior valor em V ou ao segundo maior valor em V.","menor valor em V.","menor valor em V ou ao segundo menor valor em V.","menor valor em V ou ao maior valor em V.","D","A subconsulta é correlacionada: para cada bem B1, ela conta quantos valores distintos são menores que o valor de B1. A condição `1 >= contagem` aceita contagem 0 ou 1.
+
+Contagem 0 significa que nenhum valor é menor, então B1 tem o menor valor de V. Contagem 1 significa que só um valor é menor, então B1 tem o segundo menor. O resultado traz todos os bens com o menor ou o segundo menor valor (pode haver mais de um bem com o mesmo valor). Para obter os maiores, a comparação teria de ser `B2.valor > B1.valor`.","","","",""
+"poscomp-2025-52","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","52","banco-de-dados","dificil","Sobre escalonamentos de transações de banco de dados, considere que Estado Inicial é o estado do banco de dados antes da execução do escalonamento, e Estado Final é o estado do banco de dados após a execução do escalonamento. Um escalonamento não serial S de n transações é dito serializável se:
+
+I. For equivalente em conflito a algum escalonamento serial das mesmas n transações.
+II. O estado final de S for o mesmo estado final de algum dos escalonamentos seriais das mesmas n transações, com relação a pelo menos um estado inicial.
+III. O estado final de S for o mesmo estado final de algum dos escalonamentos seriais das mesmas n transações, com relação a todos os estados iniciais.
+
+Quais estão corretas?","Apenas I.","Apenas II.","Apenas III.","Apenas I e II.","Apenas I e III.","E","Um escalonamento é serializável quando produz o mesmo efeito que alguma execução em série das transações. A I é a forma mais usada de garantir isso: se S é equivalente em conflito a um escalonamento serial, todas as operações conflitantes acontecem na mesma ordem, e o resultado é o mesmo.
+
+A III também está correta: se o estado final coincide com o de um escalonamento serial para qualquer estado inicial, o efeito é o mesmo de uma execução em série.
+
+A II está errada porque coincidir para apenas um estado inicial pode ser acaso. Por exemplo, com certos valores iniciais, duas operações diferentes podem dar o mesmo número, mas com outros valores o resultado seria diferente. Isso não garante a serialização.","","","",""
+"poscomp-2025-53","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","53","banco-de-dados","dificil","Seja cache os buffers da memória principal mantidos pelo SGBD, o processo de recuperação após falha em geral aplica regras que determinam quando uma página do banco de dados pode ser gravada do cache para a memória secundária. Algumas dessas regras são: steal, no-steal, force e no-force. Sobre o tema, analise as assertivas abaixo e assinale a alternativa correta.
+
+I. A regra force determina que todas as páginas atualizadas por uma transação são imediatamente gravadas em memória secundária antes que a transação confirme.
+II. Na regra no-force, uma página atualizada por uma transação já confirmada pode ainda estar em cache quando outra transação necessitar atualizá-la.
+III. Na regra no-steal, operações do tipo UNDO nunca serão necessárias durante o processo de recuperação.","Todas as assertivas estão corretas.","Todas as assertivas estão incorretas.","Apenas as assertivas I e II estão corretas.","Apenas as assertivas I e III estão corretas.","Apenas as assertivas II e III estão corretas.","A","As três estão corretas.
+
+I: na regra force, tudo o que a transação alterou vai para o disco antes do commit; por isso, depois de uma falha, nunca é preciso REDO das transações confirmadas. II: na regra no-force, o SGBD não é obrigado a gravar no commit, então a página alterada pode continuar no cache e ser reaproveitada por outra transação, o que economiza acessos a disco. III: na regra no-steal, páginas alteradas por transações ainda não confirmadas nunca são gravadas no disco; então o disco nunca contém mudanças de transações que falharam, e o UNDO não é necessário.","","","",""
+"poscomp-2025-61","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","61","inteligencia-artificial","facil","As árvores de decisão são modelos amplamente utilizados em problemas de classificação e regressão no contexto de aprendizado supervisionado. Esses modelos seguem uma estrutura hierárquica baseada em regras de decisão derivadas dos atributos dos dados, e cada divisão é orientada por medidas de pureza nos nós. A pureza está relacionada ao grau de homogeneidade dos dados em relação à variável alvo: quanto mais homogêneo o grupo de amostras, maior a pureza. Considerando esse contexto, assinale a alternativa que descreve corretamente o que ocorre quando um nó da árvore apresenta pureza máxima ou pureza mínima.","Quando a pureza é máxima, o nó é sempre dividido; quando é mínima, ele se torna um nó folha.","Um nó com pureza máxima não precisa ser dividido, pois todas as amostras pertencem à mesma classe, enquanto que um nó com pureza mínima tende a ser dividido para aumentar a separação entre as classes.","Um nó com pureza máxima indica que todas as classes estão equilibradas, enquanto em um nó com pureza mínima há predominância de uma única classe.","Quando a pureza é mínima, o nó não é dividido para evitar overfitting; quando a pureza é máxima, o algoritmo continua dividindo até atingir profundidade máxima.","Um nó com pureza mínima representa um estado ideal de separação, enquanto um nó com pureza máxima indica que o modelo perdeu capacidade preditiva.","B","Pureza máxima significa que todas as amostras do nó são da mesma classe (por exemplo, entropia ou índice de Gini igual a zero). Não há mais o que separar, e o nó vira folha. Pureza mínima significa classes misturadas em proporções parecidas; é aí que o algoritmo busca o atributo que melhor separa as classes e divide o nó.
+
+A e D invertem quando dividir. A C inverte as definições: classes equilibradas é pureza mínima, e uma classe predominante é pureza alta. A E também inverte: o estado ideal de separação é a pureza máxima.","","","",""
+"poscomp-2025-62","poscomp","Poscomp","Sociedade Brasileira de Computação (SBC)","2025","62","inteligencia-artificial","facil","O aprendizado por transferência (ou transfer learning) tem ganhado destaque em abordagens modernas de redes neurais profundas, sobretudo em arquiteturas convolucionais. Esse método baseia-se na reutilização de conhecimento adquirido por um modelo previamente treinado em uma tarefa de origem para resolver uma tarefa diferente, mas relacionada, no domínio alvo. A reutilização de representações extraídas de grandes bases de dados permite acelerar o processo de treinamento e reduzir os custos computacionais associados ao aprendizado do zero. Considerando esse contexto, assinale a alternativa que corretamente descreve o objetivo de se realizar esse processo em Deep Learning.","O objetivo do aprendizado por transferência é treinar redes neurais do zero com um conjunto de dados sempre maior do que o conjunto original.","O aprendizado por transferência visa evitar o uso de redes convolucionais pré-treinadas, priorizando apenas dados sintéticos no domínio alvo.","O objetivo do aprendizado por transferência é reduzir o desempenho do modelo original para aumentar a generalização em novos dados.","O aprendizado por transferência busca reutilizar conhecimentos previamente aprendidos por um modelo em uma tarefa fonte para acelerar e melhorar o desempenho em uma tarefa alvo, geralmente com menos dados.","O aprendizado por transferência substitui o processo de aprendizado supervisionado, dispensando a rotulagem de dados.","D","No aprendizado por transferência, aproveita-se uma rede já treinada em uma base grande (por exemplo, uma rede convolucional treinada no ImageNet). As primeiras camadas, que já reconhecem bordas, texturas e formas, são reaproveitadas, e só as últimas são ajustadas (fine-tuning) para a nova tarefa. Assim o treino é mais rápido e funciona com menos dados.
+
+A está errada porque a ideia é justamente não treinar do zero. B diz o contrário do método, que usa redes pré-treinadas. C está errada porque não se busca piorar o modelo. E está errada porque o ajuste para a nova tarefa normalmente continua supervisionado e precisa de dados rotulados, só que em menor quantidade.","","","",""
