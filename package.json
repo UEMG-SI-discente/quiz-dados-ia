@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "validar": "node scripts/validar.mjs",
     "validar:publicacao": "node scripts/validar.mjs --publicacao",
-    "importar": "node scripts/importar.mjs"
+    "importar": "node scripts/importar.mjs",
+    "exportar": "node scripts/exportar.mjs"
   },
   "engines": {
     "node": ">=20"

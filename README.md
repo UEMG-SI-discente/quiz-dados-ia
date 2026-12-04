@@ -34,12 +34,15 @@ Abra o endereço que aparecer no terminal (normalmente `http://localhost:5173`).
 
 ## Como adicionar questões
 
-As questões ficam em `src/data/questoes.json`. O jeito mais fácil de editar é pela planilha:
+As questões ficam em `src/data/questoes.json`. O jeito mais fácil de editar é pela planilha `dados/questoes.csv`, que já traz todas as questões do quiz:
 
-1. Use as colunas de `docs/planilha-modelo.csv` no Google Sheets.
-2. Exporte em **Arquivo > Fazer download > CSV** e salve como `dados/questoes.csv`.
-3. Rode `npm run importar`.
-4. Rode `npm run validar` e corrija o que for apontado.
+1. No Google Sheets, abra **Arquivo > Importar > Fazer upload** e envie `dados/questoes.csv`.
+2. Acrescente as questões novas em **linhas novas**, sem apagar as que já existem.
+3. Baixe em **Arquivo > Fazer download > Valores separados por vírgula (.csv)** e salve por cima de `dados/questoes.csv`.
+4. Rode `npm run importar` e depois `npm run validar`, e corrija o que for apontado.
+
+> **Atenção:** o `npm run importar` substitui todas as questões do site pelas da planilha. Uma questão que não estiver na planilha some do quiz.
+> Se alguém editou `src/data/questoes.json` direto, rode `npm run exportar` antes, para a planilha ficar igual ao site.
 
 ### Campos de cada questão
 
