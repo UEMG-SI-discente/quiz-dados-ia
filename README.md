@@ -4,7 +4,7 @@ Quiz interativo para estudo e revisão em **Dados e Inteligência Computacional*
 
 O Enade é a fonte principal das questões. O quiz também usa questões do Poscomp, de concursos públicos, de seleções de mestrado e questões elaboradas pelo grupo. Toda questão do Enade aparece com um selo em destaque (por exemplo, *Enade 2021 · Questão 23*).
 
-Projeto desenvolvido como Atividade Extensionista Curricularizada (AEC) da disciplina Tópicos em Sistemas de Informação, curso de Sistemas de Informação, pelo **Grupo 3**: Enzo José Oliveira Pereira, Lívya Silva de Carvalho, Nathan Massamb Belinato, Darleson Vieira Silva Jerônimo e Kayan Paiva.
+Projeto desenvolvido como Atividade Extensionista Curricularizada (AEC) da disciplina Tópicos em Sistemas de Informação, curso de Sistemas de Informação, pelo **Grupo 3**: Enzo José Oliveira Pereira, Lívya Silva de Carvalho, Nathan Massamb Belinato e Darleson Vieira Silva Jerônimo.
 
 **Acesse:** https://uemg-si-discente.github.io/quiz-dados-ia/
 
